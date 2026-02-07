@@ -1,0 +1,6 @@
+framework module Pods_Timers {
+  umbrella header "Pods-Timers-umbrella.h"
+
+  export *
+  module * { export * }
+}

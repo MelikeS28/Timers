@@ -6,8 +6,15 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A5FFB9586FBFB6F75BAFCE88 /* Pods_Timers.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5141BB5F12FFD2BFAAC9954D /* Pods_Timers.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		0CD7C1542F3796770025A425 /* Timers.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Timers.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		381F9AEA1C55EBE1FD676D88 /* Pods-Timers.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Timers.debug.xcconfig"; path = "Target Support Files/Pods-Timers/Pods-Timers.debug.xcconfig"; sourceTree = "<group>"; };
+		5141BB5F12FFD2BFAAC9954D /* Pods_Timers.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Timers.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		AB1362CE2EA5369C4EE16E48 /* Pods-Timers.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Timers.release.xcconfig"; path = "Target Support Files/Pods-Timers/Pods-Timers.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -36,6 +43,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A5FFB9586FBFB6F75BAFCE88 /* Pods_Timers.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -47,6 +55,8 @@
 			children = (
 				0CD7C1562F3796770025A425 /* Timers */,
 				0CD7C1552F3796770025A425 /* Products */,
+				AE0E04E1845DD22A05082018 /* Pods */,
+				EAA648BA6E3FF5A8014418F1 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -58,6 +68,23 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		AE0E04E1845DD22A05082018 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				381F9AEA1C55EBE1FD676D88 /* Pods-Timers.debug.xcconfig */,
+				AB1362CE2EA5369C4EE16E48 /* Pods-Timers.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		EAA648BA6E3FF5A8014418F1 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				5141BB5F12FFD2BFAAC9954D /* Pods_Timers.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -65,9 +92,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 0CD7C1672F3796780025A425 /* Build configuration list for PBXNativeTarget "Timers" */;
 			buildPhases = (
+				932692A1825F416914D511FD /* [CP] Check Pods Manifest.lock */,
 				0CD7C1502F3796770025A425 /* Sources */,
 				0CD7C1512F3796770025A425 /* Frameworks */,
 				0CD7C1522F3796770025A425 /* Resources */,
+				ECFDC86C74330D89321D46EB /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -77,8 +106,6 @@
 				0CD7C1562F3796770025A425 /* Timers */,
 			);
 			name = Timers;
-			packageProductDependencies = (
-			);
 			productName = Timers;
 			productReference = 0CD7C1542F3796770025A425 /* Timers.app */;
 			productType = "com.apple.product-type.application";
@@ -127,6 +154,52 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		932692A1825F416914D511FD /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Timers-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		ECFDC86C74330D89321D46EB /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Timers/Pods-Timers-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Timers/Pods-Timers-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Timers/Pods-Timers-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		0CD7C1502F3796770025A425 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -140,11 +213,13 @@
 /* Begin XCBuildConfiguration section */
 		0CD7C1682F3796780025A425 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 381F9AEA1C55EBE1FD676D88 /* Pods-Timers.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Timers/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -171,11 +246,13 @@
 		};
 		0CD7C1692F3796780025A425 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = AB1362CE2EA5369C4EE16E48 /* Pods-Timers.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Timers/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
