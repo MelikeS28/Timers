@@ -8,7 +8,7 @@ A clean, programmatic iOS countdown timer application built with Swift and **Sna
 
 | Active Countdown | Time Completed |
 |:----------------:|:--------------:|
-| <img src="StartTime.jpg" width="250"> | <img src="HomeVC.jpg" width="250"> |
+| <img src="StartTime.png" width="250"> | <img src="HomeVC.png" width="250"> |
 
 ---
 
